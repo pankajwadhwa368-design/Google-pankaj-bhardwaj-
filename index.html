@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Join the Pankaj Bhardwaj learning community for market education, beginner-friendly lessons and educational updates. No financial advice.">
+  <title>Pankaj Bhardwaj (Official) – Learning Community</title>
+
+  <!-- Google AdSense: Replace ca-pub-XXXXXXXXXXXXXXXX with your own Publisher ID.
+       This is also the AdSense Auto Ads script. Enable Auto ads in your AdSense account. -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+    crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; padding: 42px 16px;
+      display: flex; align-items: center; justify-content: center;
+      color: #f5f5f5; font-family: 'Poppins', Arial, sans-serif;
+      background-color: #111;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='92' viewBox='0 0 160 92'%3E%3Cg fill='none' stroke='%23373737' stroke-width='1.2' opacity='.8'%3E%3Cpath d='M40 1 80 23 120 1 160 23 120 46 80 23 40 46 0 23Z M40 46 80 69 120 46 160 69 M40 46 40 1 M120 46 120 1 M80 69 80 23 M0 23 0 69 40 92 80 69 120 92 160 69 160 23'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 160px 92px;
+    }
+    .card {
+      width: min(100%, 630px); padding: 48px 30px 42px; text-align: center;
+      border: 1px solid rgba(255,255,255,.15); border-radius: 30px;
+      background: linear-gradient(145deg, rgba(39,39,39,.97), rgba(28,28,28,.97));
+      box-shadow: 0 22px 65px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.04);
+    }
+    .profile {
+      width: 166px; height: 166px; object-fit: cover; border-radius: 50%;
+      border: 5px solid #f5c400; padding: 3px; background: #222;
+      box-shadow: 0 0 0 5px rgba(245,196,0,.08);
+    }
+    h1 {
+      margin: 30px 0 14px; color: #ffd21a;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(27px, 6vw, 39px); line-height: 1.22;
+      font-weight: 800; text-shadow: 0 2px 12px rgba(255,200,0,.12);
+    }
+    h1 span { display: block; }
+    .trust { margin: 18px 0 32px; color: #d0d0d0; font-size: clamp(15px, 3.7vw, 22px); }
+    .trust .check { color: #18e99a; }
+    .badges { display: flex; justify-content: center; gap: 18px; margin-bottom: 48px; flex-wrap: wrap; }
+    .badge {
+      min-width: 190px; padding: 17px 24px; border-radius: 19px;
+      background: #333; color: #fff; font-weight: 600; font-size: 17px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+    }
+    .telegram-btn {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      width: 100%; min-height: 80px; padding: 18px 22px; margin: 0 auto 48px;
+      border-radius: 50px; color: #fff; text-decoration: none;
+      font-size: clamp(18px, 4.2vw, 25px); font-weight: 700;
+      background: linear-gradient(105deg, #0878f9 0%, #08b9e9 100%);
+      box-shadow: 0 10px 28px rgba(0,153,255,.2);
+      transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+    }
+    .telegram-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(0,153,255,.32); filter: brightness(1.06); }
+    .telegram-btn:active { transform: scale(.985); }
+    .telegram-icon {
+      width: 27px; height: 27px; flex: 0 0 27px; display: inline-grid;
+      place-items: center; border-radius: 50%; color: #159fe8; background: #fff;
+      font-size: 15px; line-height: 1;
+    }
+    .features { display: grid; gap: 18px; margin-bottom: 32px; }
+    .feature {
+      display: flex; align-items: center; gap: 10px; min-height: 78px;
+      padding: 17px 19px; text-align: left;
+      border: 1px solid rgba(255,255,255,.13); border-radius: 19px;
+      background: rgba(255,255,255,.055); color: #ededed;
+      font-size: clamp(15px, 3.7vw, 21px);
+    }
+    .feature-check {
+      flex: 0 0 24px; width: 24px; height: 24px; display: inline-grid;
+      place-items: center; border-radius: 50%; color: #062b20;
+      background: #13e99b; font-size: 15px; font-weight: 800;
+    }
+    .description { max-width: 520px; margin: 0 auto; color: #aaa; font-size: 16px; line-height: 1.7; }
+    .disclaimer { margin: 18px auto 0; color: #888; font-size: 12px; line-height: 1.6; }
+    footer { margin-top: 22px; color: #777; font-size: 11px; }
+
+    @media (max-width: 480px) {
+      body { padding: 24px 12px; }
+      .card { padding: 38px 18px 32px; border-radius: 25px; }
+      .profile { width: 145px; height: 145px; }
+      h1 { margin-top: 26px; }
+      .badges { gap: 12px; margin-bottom: 38px; }
+      .badge { min-width: 145px; padding: 15px 16px; font-size: 15px; }
+      .telegram-btn { min-height: 70px; margin-bottom: 38px; }
+      .feature { min-height: 70px; padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="profile"
+      src="https://telegram-ads.riyazshaikh.com/wp-content/uploads/2025/08/pankaj-image-2.jpg"
+      alt="Pankaj Bhardwaj" onerror="this.style.display='none'">
+
+    <h1>PANKAJ BHARDWAJ <span>(OFFICIAL)™</span></h1>
+    <p class="trust"><span class="check">☑</span> A community for market learners</p>
+
+    <div class="badges">
+      <div class="badge">24/7 Updates</div>
+      <div class="badge">Free to Join</div>
+    </div>
+
+    <a class="telegram-btn" href="https://telegram.me/+XFPUrIQqh9RkYjA1"
+       target="_blank" rel="noopener noreferrer">
+      <span class="telegram-icon">➤</span> Join on Telegram
+    </a>
+
+    <section class="features" aria-label="Community features">
+      <div class="feature"><span class="feature-check">✓</span> Market Insights &amp; Discussions</div>
+      <div class="feature"><span class="feature-check">✓</span> Learn at Your Own Pace</div>
+      <div class="feature"><span class="feature-check">✓</span> Practical Learning Resources</div>
+    </section>
+
+    <p class="description">Educational content for learning and knowledge sharing. Learn together, grow together.</p>
+    <p class="disclaimer">
+      This page is for educational purposes only. Content shared here is not financial
+      or investment advice. Please do your own research before making any financial decision.
+    </p>
+    <footer>© 2026 Pankaj Bhardwaj Official</footer>
+  </main>
+</body>
+</html>
